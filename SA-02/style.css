@@ -1,0 +1,161 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    background: linear-gradient(to left, gray, black);
+}
+
+header {
+    position: sticky;
+    top: 20px;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 8px;
+    background-color: black;
+    border: 4px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+}
+
+nav a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+}
+
+nav a:hover {
+    background-color: white;
+    color: black;
+}
+
+.secao-box {
+    margin: 50px auto 0;
+    width: 100%;
+    max-width: 1000px;
+    background-color: black;
+    border: 4px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    padding: 25px;
+}
+
+h2 {
+    text-align: left;
+    font-size: 28px;
+    color: white;
+    padding-bottom: 30px;
+}
+
+.sobre-mim {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.sobre-mim img {
+    width: 260px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 4px solid rgba(255, 255, 255, 0.5);
+    flex-shrink: 0;
+}
+
+.sobre-texto p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.projetos-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card-projeto {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: black;
+    border: 4px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    width: 300px;
+    min-height: 300px;
+    padding: 25px;
+    text-align: center;
+    color: white;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card-projeto:hover {
+    border-color: white;
+}
+
+.card-projeto h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card-projeto p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.btn-projeto {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.btn-projeto:hover {
+    background-color: white;
+    color: black;
+    border-color: white;
+}
+
+.rodape {
+    text-align: center;
+}
+
+.rodape h2 {
+    text-align: center;
+}
+
+.rodape p {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.links-contato {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
